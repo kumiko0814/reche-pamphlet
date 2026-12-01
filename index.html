@@ -153,6 +153,55 @@ footer a{color:#d6cdc7;}
 .smallnote{font-size:10.5px; color:#aca29b; margin-top:14px; line-height:1.8;}
 .darkbg .smallnote{color:#948a84;}
 
+/* Re:che STAR制度 */
+.star-tbl td{font-size:14px;}
+.star-tbl td.rowlb{vertical-align:middle;}
+.star-tbl ul.dots{list-style:none; margin:0; padding:0;}
+.star-tbl ul.dots li{position:relative; padding-left:1.1em;}
+.star-tbl ul.dots li::before{content:"・"; position:absolute; left:0;}
+.star-tbl ul.dots li .sm{display:block; font-weight:500; font-size:12.5px; color:var(--ink); margin-left:-.4em;}
+.star-notes{list-style:none; margin:20px 0 0; padding:0;}
+.star-notes li{position:relative; padding-left:1.2em; font-size:13px; line-height:1.9; color:#5a5456; word-break:auto-phrase;}
+.star-notes li::before{content:"・"; position:absolute; left:0;}
+.star-org{margin-top:40px; background:#fff; border:1px solid var(--line); border-radius:22px; padding:32px 28px 28px;}
+.star-org-ttl{font-family:"Shippori Mincho","Yu Mincho",serif; font-size:20px; font-weight:700; color:var(--charcoal-deep); letter-spacing:.05em;}
+.star-org-lead{margin-top:10px; font-size:14.5px; font-weight:700; color:var(--charcoal); word-break:auto-phrase;}
+.org-flow{display:grid; grid-template-columns:1fr 110px 1fr 110px 1fr; align-items:stretch; margin-top:24px;}
+.org-box{background:#fff; border:1.5px solid var(--line); border-radius:18px; padding:22px 14px; text-align:center;}
+.org-box h4{font-size:16px; font-weight:900; color:var(--charcoal-deep); margin-bottom:12px; letter-spacing:.03em;}
+.org-box p{font-size:13.5px; line-height:1.85; color:var(--ink);}
+.org-box.main{border:2px solid var(--charcoal); background:var(--bg);}
+.org-box.main h4{color:var(--charcoal);}
+.org-arrow{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; padding:0 10px; font-size:13.5px; font-weight:900; color:var(--charcoal-deep); text-align:center; line-height:1.5;}
+.org-arrow i{display:block; width:100%; height:2px; background:var(--charcoal); position:relative;}
+.org-arrow i::after{content:""; position:absolute; right:-1px; top:50%; transform:translateY(-50%); border-left:10px solid var(--charcoal); border-top:6px solid transparent; border-bottom:6px solid transparent;}
+.star-org-foot{margin-top:22px; font-size:13px; font-weight:700; color:#5a5456; line-height:1.9; word-break:auto-phrase;}
+@media(max-width:880px){
+  .star-org{padding:24px 16px 20px; margin-top:30px;}
+  .star-org-ttl{font-size:17.5px;}
+  .star-org-lead{font-size:13.5px;}
+  .org-flow{grid-template-columns:1fr; margin-top:18px;}
+  .org-box{padding:16px 14px;}
+  .org-box h4{margin-bottom:6px;}
+  .org-box p br:not(.keep){display:none;}
+  .org-arrow{flex-direction:row-reverse; justify-content:center; gap:12px; padding:8px 0;}
+  .org-arrow i{width:2px; height:30px;}
+  .org-arrow i::after{right:auto; left:50%; top:auto; bottom:-1px; transform:translateX(-50%); border-top:10px solid var(--charcoal); border-left:6px solid transparent; border-right:6px solid transparent; border-bottom:none;}
+  .star-org-foot{font-size:12.5px;}
+  .star-org-foot br{display:none;}
+}
+@media(max-width:600px){
+  .tblwrap.star-wrap{overflow:visible; border:none; background:transparent;}
+  .star-tbl{min-width:0;}
+  .star-tbl thead{display:none;}
+  .star-tbl, .star-tbl tbody, .star-tbl tr, .star-tbl td{display:block; width:100%;}
+  .star-tbl tr{background:#fff; border:1px solid var(--line); border-radius:16px; overflow:hidden; margin-bottom:12px;}
+  .star-tbl td{border-bottom:none; padding:10px 16px;}
+  .star-tbl td.rowlb{background:var(--charcoal); color:#fff; font-size:14.5px; letter-spacing:.1em;}
+  .star-tbl td[data-label]::before{content:attr(data-label); display:block; font-size:11px; font-weight:700; color:var(--rose-deep); letter-spacing:.04em; margin-bottom:2px;}
+  .star-tbl td.hl{padding-bottom:14px;}
+}
+
 @media(max-width:880px){
   .cards.c2,.cards.c3{grid-template-columns:1fr;}
   .flow{grid-template-columns:1fr;}
@@ -437,24 +486,43 @@ footer a{color:#d6cdc7;}
   </div>
 </section>
 
-<!-- インセンティブ・キャンペーン -->
+<!-- Re:che STAR制度・キャンペーン -->
 <section>
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="en-ov en">INCENTIVE &amp; CAMPAIGN</span>
-      <h2>がんばりに、<br class="mob"><span class="u">最大20万円の奨励金</span></h2>
+      <span class="en-ov en">RE:CHE STAR &amp; CAMPAIGN</span>
+      <h2><span class="u">Re:che STAR</span><br class="mob">制度のご案内</h2>
       <div class="hairline"></div>
-      <p class="sub">一定の基準をクリアした生徒さんには、Re:che incentive（奨励金）として最大20万円をキャッシュバック。Re:cheで人生を変えようとする方を支援するため、多くの法人会員様にスポンサーとしてご協力いただいています。</p>
+      <p class="sub">Re:cheで成果を出した方には、次の受講生を支える「Re:che STAR」としてお仕事をお願いしています</p>
     </div>
-    <div class="tblwrap rv">
-      <table>
-        <thead><tr><th>ランク</th><th>期間</th><th>基準</th><th>内容</th></tr></thead>
+    <div class="tblwrap star-wrap rv">
+      <table class="star-tbl">
+        <thead><tr><th>区分</th><th>選考の目安</th><th>お願いするお仕事と報酬（1件あたり・税込）</th></tr></thead>
         <tbody>
-          <tr><td class="rowlb">ゴールド</td><td>入会から2ヶ月</td><td>単月利益30万円以上を達成</td><td class="hl">20万円キャッシュバック</td></tr>
-          <tr><td class="rowlb">シルバー</td><td>入会から6ヶ月</td><td>単月利益10万円以上を累計3回達成</td><td class="hl">10万円キャッシュバック</td></tr>
-          <tr><td class="rowlb">ブラウン</td><td>入会から12ヶ月</td><td>単月利益10万円以上を累計2回達成</td><td class="hl">3万円分の仕入れパックをプレゼント</td></tr>
+          <tr><td class="rowlb">ゴールド</td><td data-label="選考の目安">2ヶ月以内に単月利益30万円以上</td><td class="hl" data-label="お願いするお仕事と報酬（1件あたり・税込）"><ul class="dots"><li>事例取材 10万円</li><li>スクール運営素材協力10万円<span class="sm">（体験談の執筆/説明会登壇/教材監修etc）</span></li></ul></td></tr>
+          <tr><td class="rowlb">シルバー</td><td data-label="選考の目安">6ヶ月以内に単月利益10万円以上を累計3回</td><td class="hl" data-label="お願いするお仕事と報酬（1件あたり・税込）"><ul class="dots"><li>事例取材 10万円</li></ul></td></tr>
+          <tr><td class="rowlb">ブラウン</td><td data-label="選考の目安">12ヶ月以内に単月利益10万円以上を累計2回</td><td class="hl" data-label="お願いするお仕事と報酬（1件あたり・税込）"><ul class="dots"><li>3万円パックをプレゼント</li></ul></td></tr>
         </tbody>
       </table>
+    </div>
+    <ul class="star-notes rv">
+      <li>お仕事は認定者の中から内容に合う方へ個別にご依頼します。</li>
+      <li>受託は任意で、業務委託契約に基づき実施した業務に応じて報酬をお支払いします</li>
+      <li>ご依頼する業務の種類・回数は時期により異なり、すべての認定者に同じ業務をお願いするものではありません</li>
+      <li>報酬は所得として確定申告が必要な場合があります</li>
+    </ul>
+
+    <div class="star-org rv">
+      <h3 class="star-org-ttl">Re:che STAR制度の運営体制</h3>
+      <p class="star-org-lead">本制度は、協賛企業のご協賛のもと、<br class="mob">株式会社Meroneが運営しています</p>
+      <div class="org-flow">
+        <div class="org-box"><h4>協賛企業</h4><p>制度の趣旨に<br>賛同し、<br>運営費用<br>の一部を協賛</p></div>
+        <div class="org-arrow"><span>協賛金</span><i></i></div>
+        <div class="org-box main"><h4>株式会社Merone</h4><p>制度の運営・認定、<br>STARへの業務委託<br>契約の締結、<br>報酬のお支払い</p></div>
+        <div class="org-arrow"><span>業務委託<br>報酬</span><i></i></div>
+        <div class="org-box"><h4>Re:che STAR</h4><p>取材・登壇などの<br>運営業務を受託<br class="keep">その対価として<br>報酬を獲得</p></div>
+      </div>
+      <p class="star-org-foot">本制度の運営費用の一部は、協賛企業のご協賛により賄われています。<br>アンバサダー業務の委託および報酬のお支払いは、株式会社Meroneが行います。</p>
     </div>
   </div>
   <div class="board rv pconly" style="margin-top:36px;">
